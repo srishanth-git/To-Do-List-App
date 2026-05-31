@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  min-height: 100vh;
+}
+
+.container {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  height: fit-content;
+}
+
+h1 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #5a3e9b;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+  outline: none;
+}
+
+.input-area input:focus {
+  border-color: #4a90e2;
+}
+
+.input-area button {
+  padding: 10px 18px;
+  background: #764ba2;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.input-area button:hover {
+  background: #5a3e9b;
+}
+
+ul {
+  list-style: none;
+  margin-bottom: 16px;
+}
+
+ul li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+  color: #333;
+  border-radius: 4px;
+  margin-bottom: 4px;
+  background: #f3effe;
+}
+
+ul li:nth-child(even) {
+  background: #eaf0ff;
+}
+
+ul li:last-child {
+  border-bottom: none;
+}
+
+ul li input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+ul li span {
+  flex: 1;
+}
+
+ul li.done span {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+ul li button.delete {
+  background: none;
+  border: none;
+  color: #cc4444;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 0 4px;
+  line-height: 1;
+}
+
+ul li button.delete:hover {
+  color: #aa0000;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: #666;
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+}
+
+.footer button {
+  background: #764ba2;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.footer button:hover {
+  background: #5a3e9b;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #bbb;
+  font-size: 14px;
+  padding: 20px 0;
+}
